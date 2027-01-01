@@ -1,0 +1,20 @@
+# 节点凭证与客户端配置，绝不提交
+node-client/
+*.env
+credentials.env
+config.json
+shadowrocket.txt
+clash.yaml
+
+# SSH 与云厂商密钥
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# 本地杂项
+.DS_Store
+__pycache__/
+*.pyc
+.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
